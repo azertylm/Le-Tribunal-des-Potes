@@ -1,0 +1,79 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    font-size: 16px;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Bricolage Grotesque', sans-serif;
+  }
+
+  .font-mono-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Isolation stricte de la Double Barre Alphabette : jamais affectée par le mode BIG */
+.alphabette-double-bar,
+.alphabette-double-bar * {
+  line-height: 1.2;
+}
+
+/* Mode BIG : agrandit uniquement le contenu principal sous la double barre */
+.mode-big-content {
+  font-size: 20px !important;
+  line-height: 1.65 !important;
+}
+
+.mode-big-content h1 {
+  font-size: 32px !important;
+}
+
+.mode-big-content h2 {
+  font-size: 26px !important;
+}
+
+.mode-big-content h3 {
+  font-size: 22px !important;
+}
+
+.mode-big-content p,
+.mode-big-content label,
+.mode-big-content input,
+.mode-big-content textarea,
+.mode-big-content button:not(.fixed-px-btn) {
+  font-size: 19px !important;
+}
+
+@keyframes gavel-strike {
+  0% {
+    transform: rotate(-35deg) scale(1);
+  }
+  45% {
+    transform: rotate(18deg) scale(1.12);
+  }
+  65% {
+    transform: rotate(5deg) scale(1.02);
+  }
+  100% {
+    transform: rotate(0deg) scale(1);
+  }
+}
+
+.animate-gavel {
+  animation: gavel-strike 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}

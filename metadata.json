@@ -1,0 +1,6 @@
+{
+  "name": "Le Tribunal des Potes — Alphabette",
+  "description": "Soumettez vos désaccords et débats absurdes entre amis au jury de 3 IA (Juge Sévère, Juge Cynique, Juge Chaos) pour un verdict officiel, un gage et une carte Story 9:16 partageable.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
