@@ -789,8 +789,7 @@ export const AlphabetteDoubleBar: React.FC<AlphabetteDoubleBarProps> = ({
             <div className="p-5 space-y-4 text-sm text-slate-700 dark:text-slate-300">
               <div className="p-4 rounded-xl bg-amber-500/10 border border-amber-500/30 text-slate-900 dark:text-amber-100 font-semibold leading-relaxed">
                 Lancement de l’abonnement payant le <span className="underline">7 mai</span> au
-                tarif de <strong>15 € / an pour une appli</strong>, ou{' '}
-                <strong>40 € / an pour toutes les applis</strong>.
+                tarif de <strong>15 € / an par application</strong>, tarif unique.
               </div>
               <p>
                 D’ici là, profitez gratuitement de l’ensemble des fonctionnalités du{' '}
