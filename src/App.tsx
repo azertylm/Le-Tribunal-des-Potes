@@ -13,7 +13,7 @@ import {
   VolumeX,
   ExternalLink,
 } from 'lucide-react';
-import { AlphabetteDoubleBar } from './components/AlphabetteDoubleBar';
+
 import { VerdictStage } from './components/VerdictStage';
 import { SettingsDrawer } from './components/SettingsDrawer';
 import {
@@ -378,20 +378,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors">
-      {/* DOUBLE BARRE ALPHABETTE OBLIGATOIRE (Fixe en px, isolée du mode BIG) */}
-      <AlphabetteDoubleBar
-        isDark={isDark}
-        onToggleDark={() => setIsDark((d) => !d)}
-        isBigMode={isBigMode}
-        onToggleBigMode={() => setIsBigMode((b) => !b)}
-        isSimpleMode={isSimpleMode}
-        onToggleSimpleMode={() => setIsSimpleMode((s) => !s)}
-        onResetHome={() => {
-          setCurrentVerdict(null);
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        }}
-        getReadableContent={getReadablePageText}
-      />
+
 
       {/* CONTENU PRINCIPAL (S'adapte au mode BIG sans affecter la double barre) */}
       <main
